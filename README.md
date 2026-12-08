@@ -528,7 +528,7 @@ public class Maths {
 ```
 ![image](./image/hw14.png)
 
-### Homework 2
+### 2048 Homework
 ```java
 
 import java.util.ArrayList;
